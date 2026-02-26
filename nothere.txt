@@ -1,0 +1,3 @@
+User-agent: *
+noob what are you doing here flag is not here go baccck<br>
+Disallow: /hereitis.txt
